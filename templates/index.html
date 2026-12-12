@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Management System</title>
+    <style>
+        body { font-family: Arial; max-width: 600px; margin: 40px auto; }
+        h1 { color: #0b5394; }
+        li { padding: 4px 0; }
+        input, button { padding: 8px; margin: 4px 0; }
+    </style>
+</head>
+<body>
+    <h1>Student Management System - Version 1</h1>
+
+    <h3>All Students</h3>
+    <ul>
+        {% for s in students %}
+        <li>{{ s.name }} ({{ s.roll }})</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Add Student</h3>
+    <form method="POST">
+        <input name="name" placeholder="Name" required>
+        <input name="roll" placeholder="Roll No" required>
+        <button type="submit">Add</button>
+    </form>
+</body>
+</html>
